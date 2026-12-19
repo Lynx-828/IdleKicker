@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+    <AssemblyName>IdleKicker</AssemblyName>
+    <RootNamespace>IdleKicker</RootNamespace>
+    <ApplicationIcon>logo.ico</ApplicationIcon>
+    <Version>1.0.2</Version>
+    <Company>IdleKicker</Company>
+    <Description>零位移鼠标输入保活工具 - 解决手柄玩游戏被系统判定空闲导致掉帧</Description>
+    <InvariantGlobalization>true</InvariantGlobalization>
+    <TrimMode>full</TrimMode>
+  </PropertyGroup>
+</Project>

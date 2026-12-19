@@ -1,0 +1,18 @@
+如果你不放心运行别人编译的 exe，可以用下面的命令自己编译。
+需要 .NET 10 SDK（https://dotnet.microsoft.com/download）。
+
+在本文件夹打开命令行，执行：
+
+  dotnet publish IdleKicker.csproj -c Release -r win-x64 --self-contained true -p:PublishSingleFile=true -p:EnableCompressionInSingleFile=true -p:PublishTrimmed=true -p:TrimMode=full -p:RestoreSources=https://api.nuget.org/v3/index.json
+
+编译产物在：
+  bin\Release\net10.0\win-x64\publish\IdleKicker.exe
+
+如果提示找不到 NuGet 源，加上 -p:RestoreSources 参数即可（上面已包含）。
+如果只想快速测试（不发布单文件），执行：
+  dotnet build IdleKicker.csproj -c Release
+然后运行 bin\Release\net10.0\IdleKicker.exe -test
+
+源码说明：
+  Program.cs      全部逻辑，纯 Win32 API，无第三方依赖
+  IdleKicker.csproj  项目配置

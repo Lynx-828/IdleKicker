@@ -1,0 +1,15 @@
+# 构建产物
+bin/
+obj/
+*.pdb
+
+# 测试/临时文件
+stderr.txt
+stdout.txt
+err.txt
+*.log
+
+# 系统文件
+Thumbs.db
+desktop.ini
+.DS_Store
